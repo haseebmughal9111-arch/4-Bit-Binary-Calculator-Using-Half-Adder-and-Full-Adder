@@ -94,3 +94,6 @@ This project demonstrates the implementation and simulation of a 4-bit binary ca
 Course: Digital Logic Design (DLD)
 Project: 4-Bit Binary Calculator Using Half Adder and Full Adder
 Simulation Tool: NI Multisim
+
+Author
+Muhammad Haseeb
